@@ -7,4 +7,4 @@
 05. Water Fall Blender Modeling
 06. Water Fall VFX Shader 생성
 07. Create Ripple Model
-08. Create Ripple
+08. Create Ripples png File in PhotoShop
