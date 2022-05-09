@@ -21,3 +21,7 @@ void MyRoll_float(out float3 Out)
 ```    
 
 01. _floa를 붙여야 함
+
+Reference
+=============    
+<https://www.youtube.com/watch?v=Sp0sdjo9hds>
