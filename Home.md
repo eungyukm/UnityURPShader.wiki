@@ -10,3 +10,5 @@
 08. Create Ripples png File in PhotoShop
 09. Toon Shader Outline
 10. Ramp
+11. Custom Function
+12. Fluffy Shader
